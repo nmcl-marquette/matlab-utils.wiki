@@ -1,4 +1,4 @@
-The Signal Processing utilities are within the `sigproc` namespace and can be found here.
+The Signal Processing utilities are within the `sigproc` namespace and can be found [here](https://github.com/nmcl-marquette/matlab-utils-sigproc).
 
 ## Features
 
