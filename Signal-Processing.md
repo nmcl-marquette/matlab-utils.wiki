@@ -47,10 +47,17 @@ import sigproc
 data = sigproc.filter(rawdata);
 ```
 
-# Time-Series Analysis
-These tools can be used for time-domain signal processing.
+## Help
+All functions include docstrings. You can use MATLAB's built-in doc viewer: `doc`
+```matlab
+doc sigproc.subsig
+```
 
+# Functions
 
-# Frequency Analysis
-These tools are used for frequency analysis.
+- [`subsig`](https://github.com/nmcl-marquette/matlab-utils-sigproc/blob/main/%2Bsigproc/subsig.m) Extracts multiple equal-length signals from a larger signal.
+- [`multiFFT`](https://github.com/nmcl-marquette/matlab-utils-sigproc/blob/main/%2Bsigproc/multiFFT.m) Performs single-sided FFTs on multiple equal-length signals.
+
+# Classes
+
 
