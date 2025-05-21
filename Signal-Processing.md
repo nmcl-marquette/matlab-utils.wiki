@@ -1,4 +1,3 @@
-# Signal Processing
 The Signal Processing utilities are within the `sigproc` namespace and can be found here.
 
 ## Features
