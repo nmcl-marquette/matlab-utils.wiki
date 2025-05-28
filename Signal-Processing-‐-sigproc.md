@@ -1,3 +1,4 @@
+This is the Signal Processing MATLAB namespace. MATLAB namespaces are groups of functions.\
 The Signal Processing utilities are within the `sigproc` namespace and can be found [here](https://github.com/nmcl-marquette/matlab-utils-sigproc).
 
 ## Features
